@@ -1,0 +1,51 @@
+{
+  "username": "m7amedenho",
+  "name": "Mohamed Hamed",
+  "header": "m7amedenho",
+  "photo": "avatar-red-transparent.png",
+  "role": "Founder at RedTech · Software engineer",
+  "location": "Egypt",
+  "about": [
+    "I'm a software engineer based in Egypt and the founder of RedTech. I work with businesses to understand how their teams handle orders, inventory and accounting, then adapt ERPNext and Frappe to fit those workflows.",
+    "I've been building business software with C# and .NET since 2019. I use ABP Framework for enterprise backends, Next.js and TypeScript for web applications, and Kotlin for native Android development.",
+    "I study mathematics at Al-Azhar University. My current focus is LLM systems engineering, especially retrieval-augmented generation (RAG) and AI assistants that answer questions using a company's own data."
+  ],
+  "stack": [
+    ".NET",
+    "ABP Framework",
+    "Next.js",
+    "TypeScript",
+    "Flask",
+    "Frappe",
+    "ERPNext",
+    "Kotlin",
+    "Flutter",
+    "Laravel",
+    "Node.js",
+    "PostgreSQL",
+    "Docker",
+    "Python",
+    "FastAPI",
+    "LangChain"
+  ],
+  "links": {
+    "Instagram": "https://www.instagram.com/m.7amedenho/",
+    "GitHub": "https://github.com/m7amedenho",
+    "LinkedIn": "https://www.linkedin.com/in/m7amedenho/",
+    "Email": "mailto:m7amedenho@hotmail.com"
+  },
+  "contributions": [
+    [
+      "Supabase",
+      "Auth docs",
+      "Clarified when audit logs include an IP address.",
+      "https://github.com/supabase/supabase/pull/43005"
+    ],
+    [
+      "R-SCOPE",
+      "Desktop UI",
+      "Added evidence views for investigations.",
+      "https://github.com/RED-Technology-Labs/RSCOPE/pull/3"
+    ]
+  ]
+}
