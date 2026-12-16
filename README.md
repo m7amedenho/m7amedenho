@@ -1,44 +1,202 @@
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" src="profile/cards/header-light.svg" alt="m7amedenho · Mohamed Hamed · Founder at RedTech · Software engineer · Egypt"></picture>
-</p>
+# Mohamed Hamed
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" src="profile/cards/stack-light.svg" alt="Core stack — .NET, ABP Framework, Next.js, TypeScript, Flask, Frappe, ERPNext, Kotlin. Also working with Flutter, Laravel, Node.js, PostgreSQL, Docker, Python, FastAPI, LangChain"></picture>
-</p>
+**Software Developer \| LLM Engineer \| SaaS Builder**
 
-<h1>Mohamed Hamed (@m7amedenho)</h1>
+**Open source contribution:** Worked on `ip_address` in Supabase audit logs.
 
-<p>I'm a software engineer based in Egypt and the founder of RedTech. I work with businesses to understand how their teams handle orders, inventory and accounting, then adapt ERPNext and Frappe to fit those workflows.</p>
+## About Me
 
-<p>I've been building business software with C# and .NET since 2019. I use ABP Framework for enterprise backends, Next.js and TypeScript for web applications, and Kotlin for native Android development.</p>
+My name is Mohamed Hamed. I am a software developer and systems engineer
+with more than seven years of experience building software, business
+systems, and digital products. My work spans enterprise applications,
+ERP platforms, web and mobile development, and SaaS products.
 
-<p>I study mathematics at Al-Azhar University. My current focus is LLM systems engineering, especially retrieval-augmented generation (RAG) and AI assistants that answer questions using a company's own data.</p>
+I study Mathematics at Al-Azhar University. My academic background
+includes linear algebra, calculus, probability and statistics, discrete
+mathematics, and numerical methods. I am interested in combining
+mathematical foundations, software engineering, and artificial
+intelligence to build practical systems that solve real business
+problems.
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/open-source-dark.svg"><img width="100%" src="profile/cards/open-source-light.svg" alt="Open source contributions"></picture>
-</p>
+I enjoy taking ideas from concept to implementation and building
+products that can be used in real production environments. Although I
+work across a broad range of technologies, my current professional focus
+is **LLM Systems Engineering**.
 
-<p align="center">
-<a href="https://github.com/supabase/supabase/pull/43005"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contribution-0-dark.svg"><img width="49%" src="profile/cards/contribution-0-light.svg" alt="Supabase · Clarified when audit logs include an IP address."></picture></a>
-<a href="https://github.com/RED-Technology-Labs/RSCOPE/pull/3"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contribution-1-dark.svg"><img width="49%" src="profile/cards/contribution-1-light.svg" alt="R-SCOPE · Added evidence views for investigations."></picture></a>
-</p>
+## AI and LLM Engineering
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 226, PRs 8, Issues 7, Stars 6, Repos 16"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Language share by code size · TypeScript, JavaScript, Python, CSS, HTML, Other"></picture>
-</p>
+AI engineering and large language model systems are my primary areas of
+focus. I am interested in designing and building production-ready AI
+applications, including:
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 628 14 Dec 2025 – 16 Dec 2026, Current streak 1 16 Dec 2026 – 16 Dec 2026, Longest streak 9 16 Sept 2026 – 24 Sept 2026"></picture>
-</p>
+-   Large Language Model (LLM) applications
+-   Retrieval-Augmented Generation (RAG) pipelines
+-   AI agents and agent-based workflows
+-   Vector databases and semantic search
+-   AI assistants connected to internal company data
+-   AI-powered business tools and automation
 
-<p align="center">
-<a href="https://www.instagram.com/m.7amedenho/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/instagram-dark.svg"><img width="23%" src="profile/cards/instagram-light.svg" alt="Instagram"></picture></a>
-<a href="https://github.com/m7amedenho"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/github-dark.svg"><img width="23%" src="profile/cards/github-light.svg" alt="GitHub"></picture></a>
-<a href="https://www.linkedin.com/in/m7amedenho/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/linkedin-dark.svg"><img width="23%" src="profile/cards/linkedin-light.svg" alt="LinkedIn"></picture></a>
-<a href="mailto:m7amedenho@hotmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/email-dark.svg"><img width="23%" src="profile/cards/email-light.svg" alt="Email"></picture></a>
-</p>
+My tools and technologies in this area include Python, LangChain,
+LlamaIndex, OpenAI APIs, Claude, Gemini API, Hugging Face, FastAPI,
+Pinecone, ChromaDB, and Ollama.
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" src="profile/cards/footer-light.svg" alt="git push origin main — Everything up-to-date"></picture>
-</p>
+My goal is to build reliable AI systems that go beyond experimentation
+and can be integrated into real business workflows and enterprise
+applications.
+
+## Full-Stack Development Experience
+
+I have worked with several technologies across frontend, backend, and
+mobile development.
+
+### Backend Development
+
+-   **.NET and C#:** My deepest technical experience. I have been
+    working with .NET since 2019, building backend systems, APIs, and
+    business applications.
+-   **ABP Framework:** Experienced in using ABP Framework to build
+    enterprise applications. I have built a complete ERP backend using
+    this framework.
+-   **Laravel:** Experience developing production applications and
+    API-first systems.
+-   **Node.js:** Used for backend development and supporting application
+    services.
+
+### Frontend Development
+
+-   **Next.js:** I have been working with Next.js since 2022 across SaaS
+    products, ERP systems, and client projects.
+-   **React:** Used since 2021 as a core technology for building
+    interactive web applications.
+-   **TypeScript:** Used to build structured and maintainable frontend
+    applications.
+-   **Tailwind CSS:** Used for styling and building responsive
+    interfaces.
+-   **shadcn/ui and Ant Design:** Used as component libraries for
+    application interfaces.
+
+### Mobile Development
+
+-   **Kotlin:** Experience building mobile applications.
+
+## Databases and Infrastructure
+
+I have experience working with relational databases, data access tools,
+and development infrastructure.
+
+### Databases and Data Tools
+
+-   PostgreSQL
+-   MySQL
+-   Prisma
+-   TiDB Cloud
+-   Pinecone
+-   ChromaDB
+
+### Infrastructure and Development Tools
+
+-   Docker
+-   Git
+-   REST APIs
+-   Backend and frontend integration
+-   Application architecture and development workflows
+
+## Mathematics
+
+I study Mathematics at Al-Azhar University. My academic areas of study
+and interest include:
+
+-   Linear Algebra
+-   Calculus
+-   Probability and Statistics
+-   Discrete Mathematics
+-   Numerical Methods
+
+I consider mathematics an important foundation for understanding
+algorithms, machine learning, data analysis, and computational systems.
+
+## Design and Visual Tools
+
+I also have an interest in visual design and user experience. The tools
+I work with include:
+
+-   Figma for interface design and prototyping
+-   Adobe tools for graphic and visual design
+-   Blender for 3D design
+
+I value the combination of engineering, usability, and visual quality
+when building software products.
+
+## Company and Entrepreneurship
+
+I founded **RedTech** (https://redtch.com), a technology company focused on delivering software solutions for businesses. Through RedTech, I provide ERPNext implementation, customization, and business process solutions to help organizations manage and improve their operations.
+
+## Agricultural Seed Hybridization System
+
+I designed and developed a complete vegetable seed hybridization management system using the Frappe Framework. The system is built to support the workflows involved in agricultural vegetable seed breeding and hybridization, bringing the process into an integrated software platform.
+
+This project combines my experience in enterprise software development with my understanding of business workflows and the agricultural sector.
+
+## Selected Projects
+
+### Vegetable Seed Hybridization Management System
+
+A complete system for managing vegetable seed hybridization and breeding workflows, developed using the Frappe Framework.
+
+**Technology stack:** Frappe Framework.
+
+### RedGerm ( Not Completed )
+
+An enterprise plant breeding and trial management system. The platform
+supports workflows from genetic material management and field trials
+through to variety release.
+
+**Technology stack:** Laravel, React, Inertia.js, Python, R Analytics,
+PostgreSQL, and OpenWebUI.
+
+
+### Mizan
+
+A personal finance and productivity application designed for
+Arabic-speaking young people.
+
+**Technology stack:** React Native, Expo, and Supabase.
+
+### LLM Business Assistant
+
+An enterprise AI assistant that uses Retrieval-Augmented Generation
+(RAG) to answer questions based on internal company information and
+data.
+
+**Technology stack:** Python, LangChain, FastAPI, and Pinecone.
+
+### ERP System
+
+A full-scale enterprise resource planning platform designed to support
+business operations and management workflows.
+
+**Technology stack:** .NET, ABP Framework, Next.js, and PostgreSQL.
+
+### AI Sales Evaluation Engine
+
+An AI-powered system for automatically evaluating sales representatives
+using large language models and structured business data.
+
+**Technology stack:** FastAPI, LangChain, and PostgreSQL.
+
+## Professional Focus and Goals
+
+My current focus is on advancing my skills in LLM Systems Engineering
+and developing AI applications that can operate reliably in real
+business environments.
+
+
+## Online Presence
+
+-   **Portfolio:** https://www.redtch.com/team/m7amedenho
+-   **GitHub:** https://github.com/m7amedenho
+-   **LinkedIn:** https://www.linkedin.com/in/m7amedenho/
+-   **Email:** m7amedenho@hotmail.com
+-   **Instagram:** https://www.instagram.com/m.7amedenho/
+-   **TikTok:** https://www.tiktok.com/@dev.hamedenho
+-   **Facebook:** https://www.facebook.com/mo7amed7amedenho
