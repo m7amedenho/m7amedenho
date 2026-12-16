@@ -24,12 +24,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Sample data. Commits 382, PRs 47, Issues 16, Stars 89, Repos 23"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Sample data. Language share by code size · Python, TypeScript, C#, JavaScript, Dart, CSS"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 226, PRs 8, Issues 7, Stars 6, Repos 16"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Language share by code size · TypeScript, JavaScript, Python, CSS, HTML, Other"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Sample data. Contributions 902 1 Jan 2025 – 31 Dec 2025, Current streak 3 29 Dec 2025 – 31 Dec 2025, Longest streak 12 20 Jul 2025 – 31 Jul 2025"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 628 14 Dec 2025 – 16 Dec 2026, Current streak 1 16 Dec 2026 – 16 Dec 2026, Longest streak 9 16 Sept 2026 – 24 Sept 2026"></picture>
 </p>
 
 <p align="center">
